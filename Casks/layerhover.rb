@@ -1,6 +1,6 @@
 cask "layerhover" do
-  version "1.9.0"
-  sha256 "2c531ca5dd6c6c72fa884fa434b45714af99b09f373389b722dad6f165a64039"
+  version "1.9.1"
+  sha256 "d6683047910a27e6346f1414e310917da68817f3e9bd81005e2167963db490fd"
 
   url "https://github.com/kjh13242/layerhover/releases/download/v#{version}/Layerhover.zip"
   name "Layerhover for Figma"
